@@ -11,71 +11,71 @@
 <?import javafx.scene.text.Font?>
 
 <AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.gpacalculator.HelloController">
-   <children>
-      <Button fx:id="clrrtn" layoutX="370.0" layoutY="434.0" mnemonicParsing="false" onAction="#returnHome" style="-fx-background-color: Red;" text="Clear &amp; Return" textFill="WHITE" visible="false" />
-      <Label layoutX="664.0" layoutY="477.0" text="Developed by 2207001" textFill="#2f08fc" />
-      <Button fx:id="ansBtn" layoutX="365.0" layoutY="242.0" mnemonicParsing="false" onAction="#showAns" style="-fx-background-color: darkorange;" text="Show Result">
-         <font>
-            <Font size="13.0" />
-         </font>
-      </Button>
-      <Label fx:id="txt" alignment="CENTER" layoutX="293.0" layoutY="14.0" text="Welcome to the Result Page!" textFill="RED">
-         <font>
-            <Font name="Comic Sans MS" size="21.0" />
-         </font>
-      </Label>
-      <Arc fx:id="deco1" layoutX="338.0" layoutY="258.0" length="270.0" radiusX="100.0" radiusY="100.0" startAngle="45.0" stroke="BLACK" strokeType="INSIDE" type="ROUND">
-         <fill>
-            <LinearGradient endX="1.0" endY="1.0">
-               <stops>
-                  <Stop>
-                     <color>
-                        <Color red="1.0" green="0.5370370149612427" blue="0.5370370149612427" />
-                     </color>
-                  </Stop>
-                  <Stop offset="0.04026845637583892">
-                     <color>
-                        <Color red="1.0" green="0.5370370149612427" blue="0.5370370149612427" />
-                     </color>
-                  </Stop>
-                  <Stop offset="1.0">
-                     <color>
-                        <Color red="1.0" green="1.0" blue="1.0" />
-                     </color>
-                  </Stop>
-               </stops>
-            </LinearGradient>
-         </fill>
-      </Arc>
-      <Arc fx:id="deco2" layoutX="509.0" layoutY="258.0" length="270.0" radiusX="100.0" radiusY="100.0" rotate="180.0" startAngle="45.0" stroke="BLACK" strokeType="INSIDE" type="ROUND">
-         <fill>
-            <LinearGradient endX="1.0" endY="1.0">
-               <stops>
-                  <Stop>
-                     <color>
-                        <Color red="0.3400000035762787" green="0.859372079372406" blue="1.0" />
-                     </color>
-                  </Stop>
-                  <Stop offset="1.0">
-                     <color>
-                        <Color red="1.0" green="1.0" blue="1.0" />
-                     </color>
-                  </Stop>
-               </stops>
-            </LinearGradient>
-         </fill>
-      </Arc>
-      <ListView fx:id="cname" layoutX="120.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
-      <ListView fx:id="ccode" layoutX="220.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
-      <ListView fx:id="ccredit" layoutX="320.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
-      <ListView fx:id="t2name" layoutX="514.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
-      <ListView fx:id="grade" layoutX="614.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
-      <Label fx:id="cn" layoutX="134.0" layoutY="95.0" text="Course Name" visible="false" />
-      <Label fx:id="cc" layoutX="236.0" layoutY="95.0" text="Course Code" visible="false" />
-      <Label fx:id="ccd" layoutX="337.0" layoutY="95.0" text="Course Credit" visible="false" />
-      <Label fx:id="t1" layoutX="421.0" layoutY="95.0" text="Teacher 1 Name" visible="false" />
-      <Label fx:id="t2" layoutX="521.0" layoutY="95.0" text="Teacher 2 Name" textFill="#070000" visible="false" />
-      <Label fx:id="g" layoutX="648.0" layoutY="95.0" text="Grade" visible="false" />
-      <ListView fx:id="t1name" layoutX="418.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
-   </children>
+    <children>
+        <Button fx:id="clrrtn" layoutX="370.0" layoutY="434.0" mnemonicParsing="false" onAction="#returnHome" style="-fx-background-color: Red;" text="Clear &amp; Return" textFill="WHITE" visible="false" />
+        <Label layoutX="664.0" layoutY="477.0" text="Developed by 2207001" textFill="#2f08fc" />
+        <Button fx:id="ansBtn" layoutX="365.0" layoutY="242.0" mnemonicParsing="false" onAction="#showAns" style="-fx-background-color: darkorange;" text="Show Result">
+            <font>
+                <Font size="13.0" />
+            </font>
+        </Button>
+        <Label fx:id="txt" alignment="CENTER" layoutX="293.0" layoutY="14.0" text="Welcome to the Result Page!" textFill="RED">
+            <font>
+                <Font name="Comic Sans MS" size="21.0" />
+            </font>
+        </Label>
+        <Arc fx:id="deco1" layoutX="338.0" layoutY="258.0" length="270.0" radiusX="100.0" radiusY="100.0" startAngle="45.0" stroke="BLACK" strokeType="INSIDE" type="ROUND">
+            <fill>
+                <LinearGradient endX="1.0" endY="1.0">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color red="1.0" green="0.5370370149612427" blue="0.5370370149612427" />
+                            </color>
+                        </Stop>
+                        <Stop offset="0.04026845637583892">
+                            <color>
+                                <Color red="1.0" green="0.5370370149612427" blue="0.5370370149612427" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Arc>
+        <Arc fx:id="deco2" layoutX="509.0" layoutY="258.0" length="270.0" radiusX="100.0" radiusY="100.0" rotate="180.0" startAngle="45.0" stroke="BLACK" strokeType="INSIDE" type="ROUND">
+            <fill>
+                <LinearGradient endX="1.0" endY="1.0">
+                    <stops>
+                        <Stop>
+                            <color>
+                                <Color red="0.3400000035762787" green="0.859372079372406" blue="1.0" />
+                            </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                            <color>
+                                <Color red="1.0" green="1.0" blue="1.0" />
+                            </color>
+                        </Stop>
+                    </stops>
+                </LinearGradient>
+            </fill>
+        </Arc>
+        <ListView fx:id="cname" layoutX="120.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
+        <ListView fx:id="ccode" layoutX="220.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
+        <ListView fx:id="ccredit" layoutX="320.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
+        <ListView fx:id="t2name" layoutX="514.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
+        <ListView fx:id="grade" layoutX="614.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
+        <Label fx:id="cn" layoutX="134.0" layoutY="95.0" text="Course Name" visible="false" />
+        <Label fx:id="cc" layoutX="236.0" layoutY="95.0" text="Course Code" visible="false" />
+        <Label fx:id="ccd" layoutX="337.0" layoutY="95.0" text="Course Credit" visible="false" />
+        <Label fx:id="t1" layoutX="421.0" layoutY="95.0" text="Teacher 1 Name" visible="false" />
+        <Label fx:id="t2" layoutX="521.0" layoutY="95.0" text="Teacher 2 Name" textFill="#070000" visible="false" />
+        <Label fx:id="g" layoutX="648.0" layoutY="95.0" text="Grade" visible="false" />
+        <ListView fx:id="t1name" layoutX="418.0" layoutY="118.0" prefHeight="280.0" prefWidth="100.0" visible="false" />
+    </children>
 </AnchorPane>
